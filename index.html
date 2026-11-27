@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Instrumentalising Oceans — Amias Hanley</title>
+  <meta name="description"
+    content="Instrumentalising Oceans is Amias Hanley's practice-based PhD research on underwater acoustic technologies at Queen Mary University of London.">
+  <link rel="preload" as="image" href="images/collage.webp" media="(min-width: 769px)">
+  <link rel="preload" as="image" href="images/collage-portrait.webp" media="(max-width: 768px)">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="/favicon.ico">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+
+  <!-- Background collage (decorative) -->
+  <div class="backdrop" aria-hidden="true"></div>
+
+  <h1 class="visually-hidden">Instrumentalising Oceans</h1>
+
+  <!-- Intro pop-up -->
+  <div class="popup" id="popup" role="dialog" aria-modal="true" aria-labelledby="popup-title" tabindex="-1">
+    <div class="popup-panel">
+
+      <div class="step" data-step>
+        <p class="popup-title" id="popup-title">Instrumentalising Oceans</p>
+        <p>Welcome to the online home of my practice-based PhD research on underwater acoustic technologies.</p>
+      </div>
+
+      <div class="step" data-step hidden>
+        <p>Instrumentalising Oceans is a critical genealogy of underwater acoustic technologies. It examines how
+          imperial, military and conservation logics become embedded in the mechanisms of instrumentation.</p>
+        <p>The research is based at Queen Mary University of London, across Geography and Electronic Engineering, and
+          is funded by an AHRC Doctoral Landscape Award. It is supervised by Kathryn Yusoff and Anna Xambó Sedó.</p>
+      </div>
+
+      <div class="step" data-step hidden>
+        <p>This site will bring together research outputs, publications, recorded conversations, documentation of
+          work in progress, and updates as the project develops.</p>
+      </div>
+
+      <div class="step" data-step hidden>
+        <p>Coming up:</p>
+        <p><a href="https://www.ctm-festival.de/festival-2027/programme/schedule/event/rnd-2-ongoing-records"
+            target="_blank" rel="noopener">CTM Festival 2027, Research Networking Day, Berlin</a></p>
+      </div>
+
+      <div class="popup-nav">
+        <button type="button" id="btn-back">Back</button>
+        <button type="button" id="btn-next">Next</button>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Persistent corner block (shown after the pop-up is closed) -->
+  <aside class="corner" id="corner" hidden>
+    <p class="corner-title">Instrumentalising Oceans</p>
+    <p><a href="https://www.ctm-festival.de/festival-2027/programme/schedule/event/rnd-2-ongoing-records"
+        target="_blank" rel="noopener">Upcoming: CTM Festival 2027, Berlin</a></p>
+    <p><button type="button" id="btn-reopen">Read introduction</button></p>
+    <p><a href="https://www.amiashanley.com">amiashanley.com</a></p>
+  </aside>
+
+  <footer>
+    <p>Last updated: November 2026.</p>
+  </footer>
+
+</body>
+
+</html>
