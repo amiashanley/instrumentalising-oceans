@@ -53,16 +53,16 @@ body {
   inset: 0;
   background-color: #e6e6e6;
   /* shows until the image loads */
-  background-image: url("images/collage.webp");
-  background-size: cover;
-  background-position: center center;
-  background-repeat: no-repeat;
+  background-image: url("images/5x5.webp");
+  background-size: 600px auto;
+  background-position: top left;
+  background-repeat: repeat;
   z-index: 0;
 }
 
 @media (max-width: 768px) {
   .backdrop {
-    background-image: url("images/collage-portrait.webp");
+    background-size: 360px auto;
   }
 }
 
