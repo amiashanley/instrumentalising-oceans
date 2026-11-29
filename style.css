@@ -53,7 +53,7 @@ body {
   inset: 0;
   background-color: #e6e6e6;
   /* shows until the image loads */
-  background-image: url("images/2.5x2.5.webp");
+  background-image: url("images/5x5.webp");
   background-size: 600px auto;
   background-position: top left;
   background-repeat: repeat;
